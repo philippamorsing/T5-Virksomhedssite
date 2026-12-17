@@ -45,7 +45,7 @@ a {
 .hero {
   background:
     linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
-    url("/images/butik.jpg") center / cover no-repeat;
+    url("/images/butik.webp") center / cover no-repeat;
   height: 220px;
   display: flex;
   align-items: center;
