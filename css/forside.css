@@ -1,0 +1,509 @@
+/* Hero sektion */
+.div-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(49, 91, 67, 0.9) 0%, rgba(49, 91, 67, 0.6) 10%, transparent 60%);
+}
+
+.div-hero {
+  position: relative;
+  height: 45rem;
+}
+
+.hero-pic {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-p {
+  font-family: "Varsity Team";
+  position: absolute;
+  left: var(--leftspace);
+  top: 25rem;
+  font-size: 36px;
+}
+
+.hero-h1 {
+  font-family: "Golden Varsity";
+  position: absolute;
+  left: var(--leftspace);
+  top: 28rem;
+  font-size: 90px;
+  color: #fff;
+  line-height: 0.9;
+  font-weight: 200;
+}
+
+#hero-se-alle-produkter {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  line-height: 1.5;
+  /* all: unset; */
+  background-color: #0c4875;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-radius: 10px;
+  border: 2px solid white;
+  position: absolute;
+  left: var(--leftspace);
+  top: 39rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+a {
+  text-decoration: none;
+  color: #ffff;
+}
+
+#hero-se-alle-produkter:hover {
+  background-color: #08304f;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* z-index bestemmer hvilken rækkefølge laggene ligger. */
+.hero::after {
+  z-index: 1;
+}
+
+.hero-p,
+.hero-h1,
+#hero-se-alle-produkter {
+  z-index: 2;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    --leftspace: 1.5rem;
+  }
+
+  .hero-pic {
+    height: 80vh;
+    object-fit: cover;
+    object-position: 72% center;
+  }
+
+  .hero-p {
+    top: auto;
+    margin: 0;
+    top: 15.5rem;
+    font-size: 22px;
+  }
+
+  .hero-h1 {
+    top: auto;
+    top: 18rem;
+    margin: 0;
+    font-size: 12vw;
+  }
+
+  #hero-se-alle-produkter {
+    top: auto;
+    top: 25rem;
+  }
+}
+
+/* Kategorier */
+
+.kategori-h2 {
+  font-family: "Varsity Team", sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 4rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 28px;
+}
+
+.kategorier {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+
+/* Centrerer <p>-teksten under hvert billede */
+.kategorier > div {
+  text-align: center;
+  background-color: #214d34;
+  transition: filter 0.25s ease;
+}
+
+.kategori-p {
+  margin-top: 1rem;
+  margin-bottom: 1.2rem;
+  font-weight: bold;
+}
+
+.placeholderforpicture1,
+.placeholderforpicture2,
+.placeholderforpicture3,
+.placeholderforpicture4,
+.placeholderforpicture5,
+.placeholderforpicture6 {
+  height: 220px;
+  width: 200px;
+}
+
+.kategorier > div {
+  transition: filter 0.25s ease;
+  position: relative;
+}
+
+.kategorier > div::after {
+  content: "Se kategori";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.65);
+  color: white;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: none; /* så man stadig kan klikke på et link nedenunder */
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+.kategorier > div:hover::after {
+  opacity: 1;
+}
+
+/* Historie sektion */
+.historie {
+  display: flex;
+  background-color: #214d34;
+  margin-top: 6rem;
+}
+
+.historie-picture {
+  flex-direction: column;
+  gap: 0px;
+  padding: 0;
+  width: 100%;
+}
+
+.historie-picture-small3 {
+  display: flex;
+  flex-direction: column; /* Stabler dem lodret */
+  justify-content: space-between; /* Fordeler dem fra top til bund, så de matcher 500px i højde */
+  gap: 0px;
+}
+
+.placeholderforbigpicture {
+  height: auto;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 630/500;
+}
+
+.placeholderforsmallpicture1,
+.placeholderforsmallpicture2,
+.placeholderforsmallpicture3 {
+  height: 160px;
+  width: 400px;
+  background-color: rgb(209, 150, 12);
+}
+
+.historie-h2 {
+  font-family: "Varsity Team", sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 3rem;
+  margin-left: 3rem;
+  margin-bottom: 1rem;
+  font-size: 24px;
+  color: #ffff;
+}
+
+.historie-pbold {
+  font-weight: bolder;
+  margin-right: 8rem;
+  margin-left: 3rem;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.historie-p {
+  margin-right: 8rem;
+  margin-left: 3rem;
+  margin-bottom: 3rem;
+  line-height: 1.5;
+}
+
+#historie-cta {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  line-height: 1.5;
+  /* all: unset; */
+  color: #ffff;
+  background-color: #0c4875;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-radius: 10px;
+  border: 2px solid white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  margin-left: 3rem;
+}
+
+#historie-cta:hover {
+  background-color: #08304f;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 700px) {
+  .historie {
+    flex-direction: column;
+    margin-top: 3rem;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .historie-picture {
+    flex-direction: column;
+    gap: 0px;
+    padding: 0; /* Ingen grøn kant til venstre eller højre */
+    width: 100%;
+  }
+
+  .placeholderforbigpicture {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 630 / 500;
+  }
+
+  .historie-picture-small3 {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-left: 0;
+    gap: 0px;
+  }
+
+  .placeholderforsmallpicture1,
+  .placeholderforsmallpicture2,
+  .placeholderforsmallpicture3 {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .historie-h2,
+  .historie-pbold,
+  .historie-p,
+  #historie-cta {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+
+  #historie-cta {
+    margin-bottom: 3rem;
+  }
+
+  .historie-h2 {
+    margin-top: 2rem;
+  }
+
+  .historie-p {
+    margin-bottom: 1.5rem;
+  }
+
+  .historie-h2,
+  .historie-p,
+  .historie-pbold,
+  #historie-cta {
+    margin-right: 2rem;
+    margin-left: 2rem;
+  }
+}
+
+/* Populære produkter */
+.produkter-h2 {
+  font-family: "Varsity Team", sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+}
+
+.produkt-pic {
+  height: 200px;
+  width: auto;
+}
+
+.productcta {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+#populæreproduktercta {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.5;
+  /* all: unset; */
+  background-color: #719a73;
+  padding: 0.7rem;
+  border-radius: 10px;
+  border: 1px rgb(255, 255, 255) solid;
+  color: white;
+}
+
+#populæreproduktercta:hover {
+  background-color: #4c6a4e;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.produkter {
+  display: flex;
+  gap: 3px;
+  justify-content: center;
+}
+
+.produkt1,
+.produkt2,
+.produkt3,
+.produkt4 {
+  background-color: #214d34;
+  margin-bottom: 5rem;
+}
+.productnavn-p,
+.product-p {
+  text-align: center;
+  font-size: 16px;
+}
+
+.productnavn-p {
+  font-weight: bold;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.product-p {
+  margin-bottom: 2rem;
+}
+
+/* Når skærmen bliver smal, stables kortene lodret under hinanden */
+@media (max-width: 700px) {
+  .produkter {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .produkt1,
+  .produkt2,
+  .produkt3,
+  .produkt4 {
+    width: 100%;
+    max-width: 360px;
+    margin-bottom: 1.5rem;
+  }
+
+  .produkt-pic {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .productcta {
+    font-size: 14px;
+  }
+}
+
+/* Følg os på insta! */
+.insta {
+  background-color: #214d34;
+}
+
+.insta-h2 {
+  font-family: "Varsity Team", sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+  padding-top: 4rem;
+  margin-bottom: 3rem;
+  color: #fff;
+}
+
+.instagramgrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  width: 100%;
+  margin: 0;
+}
+
+.instagramplaceholder {
+  display: block;
+}
+
+.instagramplaceholder img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 700px) {
+  .instagramgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3px;
+  }
+}
+
+.instagramplaceholder {
+  width: 100%; /* Fylder hele sin grid-kolonne ud uden at flyde ud over skærmen */
+  aspect-ratio: 1 / 1; /* Gør boksene kvadratiske som Instagram-billeder (eller brug height: 150px;) */
+  background-color: darkorchid;
+  transition: filter 0.25s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.instagramplaceholder::after {
+  content: "Se profil"; /* Teksten der vises ved hover */
+  position: absolute;
+  inset: 0; /* Fylder hele boksen */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.65);
+  color: white;
+  opacity: 0; /* Skjult som udgangspunkt */
+  transition: opacity 0.2s ease;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+.instagramplaceholder:hover::after {
+  opacity: 1; /* Vises ved hover */
+}
+
+.instagramplaceholder:hover {
+  background-color: rgb(105, 34, 141);
+}

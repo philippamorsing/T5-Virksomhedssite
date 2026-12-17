@@ -1,0 +1,514 @@
+/************************************************/
+@font-face {
+  font-family: "Varsity Team";
+  src: url("fonts/VarsityTeam-Bold.otf") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* HERO ELEMENT */
+
+.hero {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.6) 30%, transparent 60%);
+}
+
+.hero img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero h1 {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #f3efe7;
+}
+
+/************************************************/
+/* KATEGORI OVERVIEW */
+
+.category-overview {
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+
+.category-overview h2 {
+  font-family: "Varsity Team", sans-serif;
+  font-weight: bold;
+  color: var(--hvid);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 2rem;
+  text-transform: uppercase;
+
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 4rem;
+}
+
+.category-grid {
+  width: 1190px;
+  height: 270px;
+  display: grid;
+  grid-template-columns: repeat(6, 190px);
+  grid-template-rows: 270px;
+  gap: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.category-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  overflow: hidden;
+}
+
+.arrow {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  outline: none;
+  box-shadow: none;
+}
+
+/* KATEOGRIBOKSE */
+
+.category {
+  width: 190px;
+  height: 270px;
+  background-color: #315b43;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.category img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.category h3 {
+  text-transform: uppercase;
+  font-size: 14px;
+  margin: 0;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f3efe7;
+  transition: background-color 0.3s ease;
+}
+
+/* HOVER */
+
+.category:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.category:hover img {
+  transform: scale(1.06);
+}
+
+.category:hover h3 {
+  background-color: #719a73;
+}
+
+/************************************************/
+/* SHOP OVERVIEW */
+
+.shop {
+  width: 1190px;
+  margin: 0 auto;
+  margin-bottom: 5rem;
+  background-color: #f3efe7;
+}
+
+.shop h2 {
+  font-family: "Varsity Team", sans-serif;
+  font-weight: bold;
+  color: var(--hvid);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 2rem;
+  text-transform: uppercase;
+  text-align: left;
+  width: 1190px;
+  margin: 0 auto 5px;
+}
+
+.shop p {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 250;
+  font-style: normal;
+  color: black;
+  margin-top: 0;
+  margin-bottom: 20px;
+  margin-right: 38rem;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 275px);
+  grid-template-rows: 448px;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* PRODUKT BILLEDER */
+.product-teaser {
+  width: 275px;
+  height: 448px;
+  box-sizing: border-box;
+  background-color: #315b43;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.product-teaser img {
+  width: 100%;
+  height: 325px;
+  object-fit: cover;
+}
+
+.product-teaser h3 {
+  margin: 0;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f3efe7;
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 14px;
+}
+
+.product-teaser p {
+  margin: 0;
+  text-align: center;
+  color: #f3efe7;
+  padding-bottom: 20px;
+}
+
+/* DATA FRONT AND BACK */
+.product-image {
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.product-image:hover {
+  opacity: 0.85;
+}
+
+/* PRODUKT KNAPPER */
+.product-buttons-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.product-buttons-grid button,
+.product-buttons-grid a {
+  width: 95px;
+  height: 30px;
+  box-sizing: border-box;
+  border: solid 1px #f3efe7;
+  border-radius: 5px;
+  background-color: #719a73;
+  color: #f3efe7;
+  font-size: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.product-buttons-grid button:hover,
+.product-buttons-grid a:hover {
+  background-color: #315b43;
+  transform: translateY(-2px);
+}
+
+.knap {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background: var(--beige);
+  color: var(--sort);
+  line-height: 1.5;
+}
+
+/* FAVORIT HJERTE */
+
+.favorite-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 35px;
+  height: 35px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  z-index: 2;
+}
+
+.favorite-icon {
+  width: 25px;
+  height: 25px;
+  fill: transparent;
+  stroke: #f3efe7;
+  stroke-width: 1.8;
+  transition:
+    transform 0.2s ease,
+    fill 0.2s ease;
+}
+
+/* HOVER */
+.favorite-button:hover .favorite-icon {
+  transform: scale(1.2);
+}
+
+/* AKTIVERET */
+.favorite-button.active .favorite-icon {
+  fill: #d94b4b;
+  stroke: #d94b4b;
+  transform: scale(1.2);
+}
+
+/* KURV POPOVER */
+
+.cart-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cart-icon {
+  cursor: pointer;
+}
+
+/* POPOVER BOKS */
+
+.cart-popover {
+  display: none;
+  position: absolute;
+  top: 45px;
+  right: 0;
+  width: 250px;
+  padding: 20px;
+  background-color: #f3efe7;
+  color: #315b43;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+  text-align: center;
+}
+
+/* OVERSKRIFT */
+
+.cart-popover h3 {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+/* TEKST */
+
+.cart-popover p {
+  font-size: 14px;
+}
+
+/* KNAP */
+
+.cart-popover a {
+  display: block;
+  padding: 10px;
+  background-color: #315b43;
+  color: #f3efe7;
+  text-decoration: none;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+/* AKTIV */
+
+.cart-popover.active {
+  display: block;
+}
+
+/************************************************/
+/* MEDIA QUERY - MOBIL */
+
+@media screen and (max-width: 768px) {
+  /* HERO */
+
+  .hero img {
+    height: 300px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+    width: 90%;
+    text-align: center;
+    top: 80%;
+  }
+
+  /* KATEGORI OVERVIEW */
+
+  .category-overview {
+    margin-top: 20px;
+    margin-bottom: 35px;
+  }
+
+  .category-overview h2 {
+    font-size: 22px;
+  }
+
+  .category-slider {
+    gap: 5px;
+  }
+
+  .category-grid {
+    width: 100%;
+    max-width: 390px;
+    height: 220px;
+    grid-template-columns: repeat(6, 150px);
+    grid-template-rows: 220px;
+    gap: 10px;
+  }
+
+  .category {
+    width: 150px;
+    height: 220px;
+    flex: 0 0 150px;
+  }
+
+  .category img {
+    height: 170px;
+  }
+
+  .category h3 {
+    height: 50px;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .arrow {
+    font-size: 14px;
+  }
+
+  /* SHOP OVERVIEW */
+
+  .shop {
+    width: 100%;
+    padding: 0 15px;
+    box-sizing: border-box;
+  }
+
+  .shop h2 {
+    width: 100%;
+    font-size: 22px;
+    margin: 0 0 5px;
+  }
+
+  .shop p {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  .shop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 15px;
+  }
+
+  /* PRODUKTKORT */
+
+  .product-teaser {
+    width: 100%;
+    height: auto;
+    min-height: 310px;
+  }
+
+  .product-teaser img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .product-teaser h3 {
+    height: auto;
+    min-height: 45px;
+    font-size: 14px;
+    padding: 5px;
+  }
+
+  .product-teaser p {
+    font-size: 13px;
+    padding-bottom: 12px;
+  }
+
+  /* PRODUKT KNAPPER */
+
+  .product-buttons-grid {
+    gap: 5px;
+    padding: 0 5px 12px;
+    box-sizing: border-box;
+  }
+
+  .product-buttons-grid button,
+  .product-buttons-grid a {
+    width: 50%;
+    height: 30px;
+    font-size: 9px;
+  }
+
+  /* FAVORIT HJERTE */
+
+  .favorite-button {
+    top: 7px;
+    right: 7px;
+    width: 30px;
+    height: 30px;
+  }
+
+  .favorite-icon {
+    width: 22px;
+    height: 22px;
+  }
+}

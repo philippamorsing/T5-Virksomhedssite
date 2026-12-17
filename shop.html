@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="stylesheet" href="css/generel.css" />
+    <link rel="stylesheet" href="css/shop.css" />
+    <title>RetroRetro.dk | Alle Produkter</title>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="top-menu">
+        <a href="https://www.facebook.com/share/1FF2cA1jA3/">
+          <img class="fb" src="images/fb.svg" alt="" />
+        </a>
+        <a
+          href="https://www.instagram.com/retroretrodk?gwpx=bGNzcXJzZXpuMWVu&fbclid=IwY2xjawWPN-VleHRuA2FlbQIxMABwZG9mBWJyaWQRMHlXRUtVMFdYWUxncXBYMjFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfGVki05W8WJ9R__f8Ok-xG88UoFShxaB0WkFwfN_Wy-Nm9GIyyiqVZGlmCHs_aem_5Xkg8gvnVcIPQCy-GtiphA"
+        >
+          <img class="insta" src="images/insta.svg" alt="" />
+        </a>
+      </div>
+
+      <section class="globalmenu">
+        <div class="logo">
+          <a href="index.html">
+            <img src="images/logo.png" alt="" />
+          </a>
+        </div>
+
+        <div class="menu">
+          <nav class="navbar" aria-label="burger-menu">
+            <button class="burger" type="button" aria-label="Åbn menu" aria-expanded="false" aria-controls="dropdown">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+
+            <ul class="menu-titler" id="dropdown">
+              <li><a href="index.html">HJEM</a></li>
+              <li><a href="shop.html">ALLE PRODUKTER</a></li>
+              <li><a href="">LEGENDER</a></li>
+              <li><a href="kontakt.html">KONTAKT OS</a></li>
+            </ul>
+          </nav>
+          <div class="icons">
+            <form action="/">
+              <input type="search" name="q" id="search" placeholder="Søg..." />
+            </form>
+            <!-- KURV FORSØG FEAT CHATGPT-->
+            <div class="cart-container">
+              <img src="images/kurv.svg" alt="Indkøbskurv" class="cart cart-icon" id="cartIcon" />
+
+              <div class="cart-popover" id="cartPopover">
+                <h3>DIN KURV</h3>
+                <p>Din kurv er tom</p>
+                <a href="shop.html">FORTSÆT MED AT SHOPPE</a>
+              </div>
+            </div>
+            <img src="images/profile.svg" alt="" />
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <!-- HERO ELEMENT -->
+      <section class="hero">
+        <img src="images/rack close up.webp" alt="to fodboldspillere" />
+        <h1>ALLE PRODUKTER</h1>
+      </section>
+
+      <!-- KATEGORIOVERBLIK-->
+      <section class="category-overview">
+        <h2>KATEGORIER</h2>
+
+        <!-- KATEOGRI-SLIDER -->
+        <div class="category-slider">
+          <button class="arrow left" onclick="moveSlider(-1)">&#10094;</button>
+
+          <!-- KATEGORI GRID -->
+          <div class="category-grid" id="categoryGrid">
+            <div class="category">
+              <img src="images/rack close up.webp" alt="" />
+              <h3>Retro Fodboldtrøjer</h3>
+            </div>
+
+            <div class="category">
+              <img src="images/simonsen close up.webp" alt="" />
+              <h3>Danske fodboldhelte</h3>
+            </div>
+
+            <div class="category">
+              <img src="images/eriksen.webp" alt="" />
+              <h3>EM 1992 | Kollektion</h3>
+            </div>
+
+            <div class="category">
+              <img src="images/blå orange væg2.webp" alt="" />
+              <h3>Maradona | Kollektion</h3>
+            </div>
+
+            <div class="category">
+              <img src="images/vinduefacde.webp" alt="" />
+              <h3>Pele | Kollektion</h3>
+            </div>
+
+            <div class="category">
+              <img src="images/close up mssi.webp" alt="" />
+              <h3>Jule fodboldtrøjer</h3>
+            </div>
+
+            <div class="category">
+              <img src="images/laudrup close up.webp" alt="" />
+              <h3>Michael Laudrup trøjer</h3>
+            </div>
+
+            <div class="category">
+              <img src="images/storefront bike.webp" alt="" />
+              <h3>Retro cykeltrøjer</h3>
+            </div>
+          </div>
+
+          <button class="arrow right" onclick="moveSlider(1)">&#10095;</button>
+        </div>
+      </section>
+
+      <!-- SHOP OVERVIEW -->
+      <section class="shop">
+        <h2>ALLE PRODUKTER</h2>
+        <p>
+          Gå på opdagelse i vores store udvalg af retro fodboldtrøjer og cykeltrøjer. Her finder du ikoniske designs, klassiske klubtrøjer og nostalgiske favoritter fra sportens verden.
+          <br /><br />Uanset om du er på jagt efter en trøje fra dit yndlingshold eller et unikt stykke sportshistorie, har vi samlet et udvalg, der hylder sportens historie, stil og passion. Find din næste favorit blandt vores mange retrofund!
+        </p>
+
+        <!-- SHOP GRID -->
+        <div class="shop-grid">
+          <!-- RÆKKE 1-->
+          <div class="product-teaser">
+            <img src="images//lilla4.webp" alt="" class="product-image" data-front="images/lilla2.webp" data-back="images/retroretro-lilla.jpg" />
+
+            <button class="favorite-button">
+              <svg class="favorite-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </button>
+
+            <h3>
+              GABRIEL BATISTUTA,<br />
+              JULETRØJE
+            </h3>
+            <p>488,- DKK</p>
+            <div class="product-buttons-grid">
+              <button class="knap">TILFØJ TIL KURV</button>
+              <a href="produktside.html" class="knap">LÆS MERE</a>
+            </div>
+          </div>
+
+          <div class="product-teaser">
+            <img src="images/blå5.webp" alt="" class="product-image" data-front="images/blå5.webp" data-back="images/retroretroblå.jpg" />
+
+            <button class="favorite-button">
+              <svg class="favorite-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </button>
+
+            <h3>
+              BERGKAMP ARSENAL,<br />
+              JULETRØJE
+            </h3>
+            <p>488,- DKK</p>
+            <div class="product-buttons-grid">
+              <button class="knap">TILFØJ TIL KURV</button>
+              <a href="produkter/batistuta.html" class="knap">LÆS MERE</a>
+            </div>
+          </div>
+
+          <div class="product-teaser">
+            <img src="images/grøn2.webp" alt="" class="product-image" data-front="images/grøn2.webp" data-back="images/retroretro-grøn.jpg" />
+            <button class="favorite-button">
+              <svg class="favorite-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </button>
+
+            <h3>
+              ERIC CANTONA,<br />
+              JULETRØJE
+            </h3>
+            <p>488,- DKK</p>
+            <div class="product-buttons-grid">
+              <button class="knap">TILFØJ TIL KURV</button>
+              <a href="produktside.html" class="knap">LÆS MERE</a>
+            </div>
+          </div>
+
+          <div class="product-teaser">
+            <img src="images/close up mssi.webp" alt="" class="product-image" data-front="images/close up mssi.webp" data-back="images/retroretro-messi.jpg" />
+
+            <button class="favorite-button">
+              <svg class="favorite-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </button>
+
+            <h3>
+              LIONEL MESSI,<br />
+              JULETRØJE
+            </h3>
+            <p>488,- DKK</p>
+            <div class="product-buttons-grid">
+              <button class="knap">TILFØJ TIL KURV</button>
+              <a href="produkter/batistuta.html" class="knap">LÆS MERE</a>
+            </div>
+          </div>
+
+          <!-- RÆKKE 2-->
+          <div class="product-teaser">
+            <img src="images/lilla4.webp" alt="" class="product-image" data-front="images/lilla2.webp" data-back="images/retroretro-lilla.jpg" />
+
+            <button class="favorite-button">
+              <svg class="favorite-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </button>
+
+            <h3>
+              GABRIEL BATISTUTA,<br />
+              JULETRØJE
+            </h3>
+            <p>488,- DKK</p>
+            <div class="product-buttons-grid">
+              <button class="knap">TILFØJ TIL KURV</button>
+              <a href="produkter/batistuta.html" class="knap">LÆS MERE</a>
+            </div>
+          </div>
+
+          <div class="product-teaser">
+            <img src="images/blå5.webp" alt="" class="product-image" data-front="images/blå5.webp" data-back="images/retroretroblå.jpg" />
+
+            <button class="favorite-button">
+              <svg class="favorite-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </button>
+
+            <h3>
+              BERGKAMP ARSENAL,<br />
+              JULETRØJE
+            </h3>
+            <p>488,- DKK</p>
+            <div class="product-buttons-grid">
+              <button class="knap">TILFØJ TIL KURV</button>
+              <a href="produkter/batistuta.html" class="knap">LÆS MERE</a>
+            </div>
+          </div>
+
+          <div class="product-teaser">
+            <img src="images/grøn2.webp" alt="" class="product-image" data-front="images/grøn2.webp" data-back="images/retroretro-grøn.jpg" />
+            <button class="favorite-button">
+              <svg class="favorite-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </button>
+
+            <h3>
+              ERIC CANTONA,<br />
+              JULETRØJE
+            </h3>
+            <p>488,- DKK</p>
+            <div class="product-buttons-grid">
+              <button class="knap">TILFØJ TIL KURV</button>
+              <a href="produkter/batistuta.html" class="knap">LÆS MERE</a>
+            </div>
+          </div>
+
+          <div class="product-teaser">
+            <img src="images/close up mssi.webp" alt="" class="product-image" data-front="images/close up mssi.webp" data-back="images/retroretro-messi.jpg" />
+
+            <button class="favorite-button">
+              <svg class="favorite-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </button>
+
+            <h3>
+              LIONEL MESSI,<br />
+              JULETRØJE
+            </h3>
+            <p>488,- DKK</p>
+            <div class="product-buttons-grid">
+              <button class="knap">TILFØJ TIL KURV</button>
+              <a href="produkter/batistuta.html" class="knap">LÆS MERE</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <section class="logo-and-socials">
+        <a href="index.html">
+          <img class="logo" src="images/logo.png" alt="" />
+        </a>
+        <div class="socials">
+          <a href="https://www.facebook.com/share/1FF2cA1jA3/">
+            <img class="fb" src="images/fb.svg" alt="" />
+          </a>
+          <a
+            href="https://www.instagram.com/retroretrodk?gwpx=bGNzcXJzZXpuMWVu&fbclid=IwY2xjawWPN-VleHRuA2FlbQIxMABwZG9mBWJyaWQRMHlXRUtVMFdYWUxncXBYMjFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfGVki05W8WJ9R__f8Ok-xG88UoFShxaB0WkFwfN_Wy-Nm9GIyyiqVZGlmCHs_aem_5Xkg8gvnVcIPQCy-GtiphA"
+          >
+            <img class="insta" src="images/insta.svg" alt="" />
+          </a>
+        </div>
+      </section>
+
+      <section class="footer-indhold">
+        <div class="open">
+          <ul>
+            <li><h4>ÅBNINGSTIDER</h4></li>
+            <li><p>Fredag 13.00 - 17.00</p></li>
+            <li><p>Lørdag 11.00 - 15.00</p></li>
+            <li><p>Søndag 11.00 - 15.00</p></li>
+          </ul>
+        </div>
+        <div class="contact">
+          <ul>
+            <li>
+              <a href="kontakt.html"><h4>KONTAKT OS</h4></a>
+            </li>
+            <li><p>Adresse: Nordre Frihavnsgade 17, 2100 København</p></li>
+            <li><p>E-mail: retro@retroretro.dk</p></li>
+          </ul>
+        </div>
+        <div class="info">
+          <ul>
+            <li><h4>INFORMATION</h4></li>
+            <li><p>Om os</p></li>
+            <li><p>Vilkår og betingelser</p></li>
+            <li><p>Returpolitik</p></li>
+            <li><p>Privatlivspolitik</p></li>
+          </ul>
+        </div>
+      </section>
+    </footer>
+  </body>
+  <script src="js/login.js"></script>
+  <script src="js/total.js"></script>
+</html>

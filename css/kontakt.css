@@ -1,0 +1,304 @@
+/* ========== VARIABLER ========== */
+:root {
+  --groen-topbar: #214d34;
+  --groen-header: #315b43;
+  --groen: #315b43;
+  --beige: #f3efe7;
+  --blaa: #0c4875;
+  --hvid: #ffffff;
+  --sort: #000000;
+  --fejl: #b3261e;
+}
+
+/* ========== RESET ========== 
+(Den nulstiller browserens standardafstande og sørger for, at padding og border regnes med i elementernes bredde)*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background: var(--beige);
+  color: var(--sort);
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* (a fjerner understregningen på links og får dem til at bruge den samme farve som teksten omkring dem*/
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ========== HERO ========== */
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url("/images/butik.jpg") center / cover no-repeat;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  h1 {
+    font-family: "Varsity Team", sans-serif;
+    font-weight: bold;
+    color: var(--hvid);
+    text-transform: uppercase;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    letter-spacing: 1px;
+  }
+}
+
+/* ========== KONTAKT ========== */
+.venstre {
+  display: flex;
+  flex-direction: column;
+}
+
+.kontakt {
+  padding: 60px 24px;
+}
+
+.kontakt-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+}
+
+/* Bokse */
+.bokse {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.boks {
+  background: var(--groen);
+  color: var(--hvid);
+  text-align: center;
+  padding: 18px 12px;
+  font-size: 0.7rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.boks i {
+  background: var(--groen);
+  color: var(--hvid);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.boks h3 {
+  font-family: "Varsity Team", sans-serif;
+  font-weight: bold;
+  color: var(--hvid);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.boks-bred {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  justify-items: center;
+  gap: 8px;
+}
+
+.some:hover {
+  opacity: 0.8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Kort */
+.kort {
+  margin-top: 12px;
+  height: 260px;
+}
+
+/*iframe er en forkortelse for inline frame, og det er et HTML-element, der i vores tilfælde viser Google Maps inde i vores side, ligesom et lille vindue.*/
+.kort iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Formular */
+.hojre h2 {
+  font-family: "Varsity Team", sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+}
+
+.intro {
+  color: #000000;
+  margin-bottom: 24px;
+}
+
+.felt {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.felt label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.felt input,
+.felt textarea {
+  font-family: inherit;
+  font-size: 0.8rem;
+  padding: 8px 10px;
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  background: #ececec;
+  width: 100%;
+}
+
+.felt textarea {
+  background: #f6f6f6;
+}
+
+/* (Focus gælder, når brugeren har klikket ind i et felt. Her får feltet en blå kant (outline) og hvid baggrund, så man kan se, hvilket felt man skriver i) */
+.felt input:focus,
+.felt textarea:focus {
+  outline: 2px solid var(--blaa);
+  background: var(--hvid);
+}
+
+.fejl {
+  color: var(--fejl);
+  font-size: 0.7rem;
+  margin-top: 4px;
+  min-height: 1em;
+}
+
+.send {
+  width: 100%;
+  padding: 12px;
+  background: var(--blaa);
+  color: var(--hvid);
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.send:hover {
+  background: #163554;
+}
+.tak {
+  margin-top: 14px;
+  padding: 10px;
+  background: #dcebdf;
+  color: var(--groen);
+  font-size: 0.8rem;
+  border-radius: 4px;
+}
+
+/* ========== RESPONSIVT ========== */
+/* Tablet */
+@media (max-width: 900px) {
+  .kontakt-grid {
+    grid-template-columns: 1fr;
+  }
+  .nav {
+    gap: 16px;
+  }
+  .search input {
+    width: 100px;
+  }
+}
+
+/* Mobil */
+@media (max-width: 700px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+  .burger {
+    display: block;
+    order: 2;
+    margin-left: auto;
+  }
+  .nav-tools {
+    order: 3;
+  }
+
+  .nav {
+    order: 4;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    display: none;
+  }
+  .nav.open {
+    display: flex;
+  }
+  .nav a {
+    padding: 12px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .hero {
+    height: 160px;
+  }
+  .kontakt {
+    padding: 40px 16px;
+  }
+
+  .bokse {
+    grid-template-columns: 1fr;
+  }
+  .boks-bred {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 16px;
+  }
+  .footer-kolonner {
+    flex-direction: column;
+    gap: 20px;
+    border-left: none;
+    padding-left: 0;
+  }
+}
